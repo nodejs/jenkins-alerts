@@ -290,7 +290,7 @@
     "description": "Windows 2016 on Azure with Visual Studio 2017",
     "diskUsage": 35,
     "architecture": "Windows Server 2016 (amd64)",
-    "monitorVersion": "3386.v353e57a_1b_ea_0",
+    "monitorVersion": null,
     "isOffline": true,
     "isTemporarilyOffline": true,
     "offlineCauseReason": "",
@@ -1014,7 +1014,7 @@
   "test-iinthecloud-ibmi74-ppc64_be-1": {
     "name": "test-iinthecloud-ibmi74-ppc64_be-1",
     "description": "",
-    "diskUsage": 93,
+    "diskUsage": 92,
     "architecture": "OS/400 (ppc64)",
     "monitorVersion": "3352.v17a_fb_4b_2773f",
     "isOffline": false,
