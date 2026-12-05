@@ -266,7 +266,7 @@
   "test-azure_msft-win11_vs2022-x64-4": {
     "name": "test-azure_msft-win11_vs2022-x64-4",
     "description": "Windows 11 with Visual Studio 2022",
-    "diskUsage": 66,
+    "diskUsage": 65,
     "architecture": "Windows 11 (amd64)",
     "monitorVersion": "3386.v353e57a_1b_ea_0",
     "isOffline": false,
@@ -290,7 +290,7 @@
     "description": "Windows 2016 on Azure with Visual Studio 2017",
     "diskUsage": 35,
     "architecture": "Windows Server 2016 (amd64)",
-    "monitorVersion": null,
+    "monitorVersion": "3386.v353e57a_1b_ea_0",
     "isOffline": true,
     "isTemporarilyOffline": true,
     "offlineCauseReason": "",
@@ -1135,7 +1135,7 @@
   "test-mnx-ubuntu2204-x64-1": {
     "name": "test-mnx-ubuntu2204-x64-1",
     "description": "jenkins-workspace",
-    "diskUsage": 42,
+    "diskUsage": 38,
     "architecture": "Linux (amd64)",
     "monitorVersion": "3386.v353e57a_1b_ea_0",
     "isOffline": true,
