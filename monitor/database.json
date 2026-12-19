@@ -585,7 +585,7 @@
   "test-ibm-aix72-ppc64_be-1": {
     "name": "test-ibm-aix72-ppc64_be-1",
     "description": "AIX 7.2 Power 9 - IBM,9009-22A / 4C32T / 32G / 512M swap",
-    "diskUsage": 61,
+    "diskUsage": 60,
     "architecture": "AIX (ppc64)",
     "monitorVersion": "3352.v17a_fb_4b_2773f",
     "isOffline": false,
@@ -618,7 +618,7 @@
   "test-ibm-aix73-ppc64_be-1": {
     "name": "test-ibm-aix73-ppc64_be-1",
     "description": "AIX 7.3 Power 9 - IBM,9009-22A / 3C24T / 16G / 512M swap",
-    "diskUsage": 35,
+    "diskUsage": 33,
     "architecture": "AIX (ppc64)",
     "monitorVersion": "3386.v353e57a_1b_ea_0",
     "isOffline": false,
@@ -981,7 +981,7 @@
   "test-iinthecloud-ibmi74-ppc64_be-1": {
     "name": "test-iinthecloud-ibmi74-ppc64_be-1",
     "description": "",
-    "diskUsage": 88,
+    "diskUsage": 87,
     "architecture": "OS/400 (ppc64)",
     "monitorVersion": "3352.v17a_fb_4b_2773f",
     "isOffline": false,
